@@ -1,0 +1,2 @@
+All our state's court records are housed at the Oklahoma Supreme Court Network (OSCN) website.  There are several search tools you can use.
+* You can search [oscn.net/dockets](https://www.oscn.net/dockets/) here
