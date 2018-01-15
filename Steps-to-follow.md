@@ -11,4 +11,4 @@ and and date range:
 (this tells the OSCN db to list all cases filed after 11/01/2017, and before 11/30/2017)
 
 In this example, you can see that the database gives back a list of cases:
-![oscn search results](https://www.dropbox.com/s/glb8go27zj9fnsp/Screenshot-2018-1-15%20OSCN%20Search%20Results.png)
+![oscn search results](https://codefortulsa.files.wordpress.com/2018/01/screenshot-2018-1-15-oscn-search-results.png)
