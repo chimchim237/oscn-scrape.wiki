@@ -12,3 +12,24 @@ and and date range:
 
 In this example, you can see that the database gives back a list of cases:
 ![oscn search results](https://codefortulsa.files.wordpress.com/2018/01/screenshot-2018-1-15-oscn-search-results.png)
+
+as you can see, there are several duplicates.
+There are also several case types where 'ASSAULT ON POLICE OFFICER' would be completely irrelevant. Such a phrase is very unlikely to appear on a tax review, or drivers license filing, or the record for a marriage license.
+
+So with this list, we need to:
+1. Only follow links that start with CM- or CF-
+2. Don't follow a case more than once.
+
+Once you get a list of cases to follow, the URL for a case is quite easy. We've got a new URL:
+
+http://www.oscn.net/dockets/GetCaseInformation.aspx?db=alfalfa&number=CM-2017-00145
+
+The county is provided by `db=alfalfa` and the case number is provided by `number=CM-2017-00145`
+
+At this URL, we would search for our phrase. Where this URL only has the word Assault, 
+http://www.oscn.net/dockets/GetCaseInformation.aspx?db=alfalfa&number=CM-2017-00145
+
+you can see in this result, under counts, that we find our result 'ASSAULT ON POLICE OFFICER':
+http://www.oscn.net/dockets/GetCaseInformation.aspx?db=alfalfa&number=CM-2017-00148&cmid=99656
+
+When compiling the results of our search, we need to include (store a record of) cases with positive results, and reject (do not store) all other cases.
