@@ -19,6 +19,8 @@ There are also several case types where 'ASSAULT ON POLICE OFFICER' would be com
 So with this list, we need to:
 1. Only follow links that start with CM- or CF-
 2. Don't follow a case more than once.
+3. Alter the URL so that you can search for a new date range, and/or a new county.
+4. Repeat.
 
 Once you get a list of cases to follow, the URL for a case is quite easy. We've got a new URL:
 
