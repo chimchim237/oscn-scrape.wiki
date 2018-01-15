@@ -5,3 +5,5 @@ All our state's court records are housed at the Oklahoma Supreme Court Network (
 * There is a more comprehensive search tool, at [oscn.net/applications/oscn/search.asp](http://www.oscn.net/applications/oscn/search.asp) but it only contains published cases, not current active dockets. A single trial case may see multiple published opinions. However, the only way to find all the motions, rulings, and more is to view the docket.
 
 There appears to be no current way to search the OSCN database for certain keywords, or search against any data fields in the docket beyond their limited web search tool.  If one wanted to find all cases in Tulsa County in the past two months, containing the word, "collections" or all instances where a bench warrant was issued, etc. you can't do that; you'd already have to know cases ahead of time. 
+
+There are some scripts [that have been written](https://github.com/chimchim237/oscn-scrape/wiki/OSCN-Scrapers) to sort through OSCN data, but they are not quite what we want to accomplish for a keyword search.
